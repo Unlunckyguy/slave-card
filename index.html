@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SLAVE CARD | 奴隸牌 官方網站</title>
+    <link href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&display=swap" rel="stylesheet">
+    <style>
+        /*  風格 CSS */
+        body {
+            background-color: #000; /* 經典黑底 */
+            color: #fff; /* 白字 */
+            font-family: 'Courier New', Courier, monospace; /* 字體 */
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* 導覽列 */
+        nav {
+            border-bottom: 4px solid #fff;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            background-color: #000;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        nav a:hover {
+            color: #ffff00; 
+            text-shadow: 2px 2px #ff0000;
+        }
+
+       
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            border: 6px solid #fff;
+            margin: 20px;
+        }
+
+        h1 {
+            font-size: 4rem;
+            color: #fff;
+            margin-bottom: 10px;
+            letter-spacing: 5px;
+        }
+
+        .heart {
+            color: #ff0000; /* 靈魂紅心 */
+            font-size: 3rem;
+            margin: 20px 0;
+            animation: beat 1s infinite;
+        }
+
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        /* 按鈕風格 */
+        .download-btn {
+            background-color: #000;
+            color: #fff;
+            border: 4px solid #fff;
+            padding: 15px 40px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: 0.3s;
+            text-transform: uppercase;
+            font-family: inherit;
+        }
+
+        .download-btn:hover {
+            background-color: #fff;
+            color: #000;
+            box-shadow: 0 0 20px #fff;
+        }
+
+        /* 規則介紹區塊 */
+        .section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            border-left: 8px solid #ffff00;
+            padding-left: 15px;
+            color: #ffff00;
+            font-size: 2rem;
+        }
+
+        .rule-card {
+            border: 2px solid #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .rule-card h3 {
+            color: #ff0000; /* 靈魂卡相關色系 */
+        }
+
+        /* 頁尾 */
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        /* 響應式 */
+        @media (max-width: 600px) {
+            h1 { font-size: 2.5rem; }
+            nav { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#rules">RULES</a>
+        <a href="#download">DOWNLOAD</a>
+        <a href="#modes">MODES</a>
+    </nav>
+
+    <div class="hero" id="home">
+        <h1>SLAVE CARD</h1>
+        <p>這是一個關於勇氣、金幣與靈魂的策略對戰 [cite: 2]</p>
+        <div class="heart">❤</div>
+        <br>
+        <button class="download-btn" onclick="location.href='#download'">現在下載</button>
+    </div>
+
+    <div class="section" id="rules">
+        <h2>遊戲規則簡介</h2>
+        
+        <div class="rule-card">
+            <h3>1. 物件組成 [cite: 6]</h3>
+            <ul>
+                <li><strong>奴隸卡：</strong> 每張附帶不同效果 [cite: 7]。</li>
+                <li><strong>金幣卡：</strong> 1-6 點數，用於競標 [cite: 8]。</li>
+                <li><strong>靈魂卡：</strong> 1-6 點數，與奴隸卡綁定作為戰鬥力 [cite: 9, 15]。</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>2. 競標階段 (Bidding) [cite: 13]</h3>
+            <p>玩家需使用手中的金幣卡競標奴隸卡。您可以出最多 2 張金幣卡 [cite: 21]。只要參與競標，就會暴露您的金幣情報 [cite: 22]。</p>
+            <ul>
+                <li><strong>得標：</strong> 點數大於對方，獲得奴隸卡並消耗金幣 [cite: 25]。</li>
+                <li><strong>落標：</strong> 點數小於對方，返還金幣 [cite: 26]。</li>
+                <li><strong>流標：</strong> 點數相同，該卡片排到隊列最後 [cite: 24]。</li>
+            </ul>
+        </div>
+
+        <div class="rule-card">
+            <h3>3. 戰鬥階段 (Battle) [cite: 31]</h3>
+            <p>使用三戰兩勝制，比拚靈魂點數大小 [cite: 33]。每回合選擇一張奴隸卡出戰，並可裝備一張增強能力的裝備卡 [cite: 10, 32]。</p>
+        </div>
+    </div>
+
+    <div class="section" id="modes">
+        <h2>遊玩模式 </h2>
+        <p>支援 <strong>桌遊(雙人)</strong>、<strong>手機/PC(單人)</strong> 跨平台遊玩 [cite: 3, 4, 5]。</p>
+        <p>單人模式包含「肉鴿 (Roguelike)」要素，挑戰 10 步一個魔王，走向結局 [cite: 44, 45, 50]。</p>
+    </div>
+
+    <div class="section" id="download" style="text-align: center;">
+        <h2>DOWNLOAD</h2>
+        <p>準備好出賣你的靈魂了吗？</p>
+        <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+            <button class="download-btn">PC 版下載</button>
+            <button class="download-btn">Android 下載</button>
+            <button class="download-btn">桌遊說明書 (PDF)</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SLAVE CARD PROJECT. Stay Determined. ❤</p>
+    </footer>
+
+</body>
+</html>
